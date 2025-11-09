@@ -1,0 +1,39 @@
+/* style.css */
+
+/* Petite marge autour du body */
+body {
+    margin: 0;
+    padding: 0;
+}
+
+/* Scroll pour le feed si trop long */
+#feed {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Scroll pour la liste des utilisateurs */
+#usersList {
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+/* Styles personnalisés pour boutons */
+button {
+    cursor: pointer;
+}
+
+/* Avatar rond */
+#userAvatar {
+    border: 2px solid #4F46E5; /* Indigo */
+}
+
+/* Input pseudo et textarea */
+input, textarea {
+    outline: none;
+}
+
+/* Petit style pour erreur de connexion */
+#authError {
+    font-size: 0.9rem;
+}
